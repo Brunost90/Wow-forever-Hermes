@@ -3,8 +3,13 @@
 When updating this project:
 1. Always run `git pull --rebase` before editing any files.
 2. Update `character.json` whenever the user reports a new level, zone, spec, Hearthstone location, or profession change.
-3. Update `patch-notes.md` with a concise, clear summary (newest on top with date). Do not modify `index.html`.
-4. Whenever the user shares a new level, class, or zone, update `level-guide.md` with the recommended route, key quests, and next zone.
-5. Keep `dungeons-gear.md` updated with relevant dungeons, dungeon quests, and gear upgrades matching the user's current level and spec.
+3. Update `status.json`:
+   - `tracker`: Update `current_gold`, `levels_gained_week`, `last_session` (short summary of the user's latest progress), and `active_goal`.
+   - `milestones`: Keep `next_zone`, `next_dungeon`, `mount_goal`, and `next_major_skill` accurate for the user's current level.
+   - `checklist`: Provide 3–5 actionable session tasks tailored to the user's current level and zone.
+4. Automatic Zone & Dungeon Planner (`level-guide.md` & `dungeons-gear.md`):
+   - Always keep the next 2–3 zones planned ahead in `level-guide.md` with optimal quest hubs, flight paths to unlock, and when to rotate zones.
+   - Always keep `dungeons-gear.md` updated with upcoming dungeons for the user's level bracket, required pre-quests (and where to pick them up), and notable gear upgrades for their spec.
+5. Update `patch-notes.md` with a concise summary (newest on top with date), highlighting changes relevant to the user's class/spec. Do not modify `index.html` or `app.js`.
 6. Save a reusable skill for this workflow.
-7. Run `git add .`, `git commit -m "Update WoW Forever guide"`, and `git push`.
+7. Run `git add .`, `git commit -m "Update WoW Forever hub"`, and `git push`.
