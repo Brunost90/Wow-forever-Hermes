@@ -9,9 +9,11 @@
     :root {
       --bg: #0b0e14;
       --card: #131822;
+      --card-alt: #181f2c;
       --border: #252e3f;
       --gold: #f5b942;
       --blue: #4da3ff;
+      --green: #4ade80;
       --text: #e6eaf2;
       --muted: #8b96a8;
       --class-color: #f5b942;
@@ -21,7 +23,7 @@
       background: radial-gradient(circle at top, #161f30 0%, var(--bg) 60%);
       color: var(--text);
       font-family: system-ui, -apple-system, sans-serif;
-      max-width: 1020px;
+      max-width: 1180px;
       margin: 0 auto;
       padding: 1.75rem 1rem 4rem;
       line-height: 1.65;
@@ -85,14 +87,8 @@
       font-weight: 700;
       color: var(--class-color);
     }
-    .char-sub {
-      color: var(--text);
-      font-weight: 500;
-    }
-    .char-meta {
-      color: var(--muted);
-      font-size: 0.8rem;
-    }
+    .char-sub { color: var(--text); font-weight: 500; }
+    .char-meta { color: var(--muted); font-size: 0.8rem; }
     .title-area {
       display: flex;
       flex-direction: column;
@@ -114,12 +110,18 @@
       border-radius: 999px;
       border: 1px solid var(--border);
     }
+    .layout-grid {
+      display: grid;
+      grid-template-columns: 1fr 330px;
+      gap: 1.5rem;
+      align-items: start;
+    }
     .controls {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 0.75rem;
-      margin-bottom: 1.25rem;
+      margin-bottom: 1rem;
     }
     .tabs {
       display: flex;
@@ -148,18 +150,15 @@
       border: 1px solid var(--border);
       padding: 0.55rem 0.9rem;
       border-radius: 6px;
-      min-width: 220px;
-      font-size: 0.95rem;
+      min-width: 200px;
+      font-size: 0.92rem;
     }
-    #search:focus {
-      outline: none;
-      border-color: var(--blue);
-    }
+    #search:focus { outline: none; border-color: var(--blue); }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 1.75rem;
+      padding: 1.65rem;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
     }
     .card h2 {
@@ -177,6 +176,137 @@
       padding: 0.15rem 0.4rem;
       border-radius: 4px;
       font-size: 0.9em;
+    }
+    pre {
+      position: relative;
+      background: #0d1118;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.85rem 1rem;
+      overflow-x: auto;
+    }
+    pre code { background: transparent; padding: 0; }
+    .copy-btn {
+      position: absolute;
+      top: 6px;
+      right: 6px;
+      font-size: 0.72rem;
+      padding: 0.25rem 0.5rem;
+      background: var(--card-alt);
+      color: var(--muted);
+    }
+    .copy-btn:hover { color: var(--gold); }
+
+    /* Sidebar Widgets */
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .widget {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    }
+    .widget-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin: 0 0 0.85rem 0;
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .milestone-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      font-size: 0.86rem;
+    }
+    .milestone-item {
+      background: var(--card-alt);
+      border-left: 3px solid var(--blue);
+      padding: 0.5rem 0.7rem;
+      border-radius: 0 6px 6px 0;
+    }
+    .milestone-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--muted);
+      display: block;
+    }
+    .milestone-val {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Checklist */
+    .checklist {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.55rem;
+      font-size: 0.88rem;
+      background: var(--card-alt);
+      padding: 0.5rem 0.65rem;
+      border-radius: 6px;
+      border: 1px solid transparent;
+    }
+    .checklist li.done {
+      opacity: 0.55;
+      text-decoration: line-through;
+    }
+    .checklist input[type="checkbox"] {
+      accent-color: var(--gold);
+      margin-top: 0.25rem;
+      cursor: pointer;
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+    }
+    .checklist label { cursor: pointer; flex: 1; }
+    .del-note {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 0 4px;
+      font-size: 0.85rem;
+    }
+    .del-note:hover { color: #f87171; }
+    .add-task-row {
+      display: flex;
+      gap: 0.4rem;
+      margin-top: 0.85rem;
+    }
+    .add-task-row input {
+      flex: 1;
+      background: #0d1118;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.45rem 0.65rem;
+      border-radius: 6px;
+      font-size: 0.84rem;
+    }
+    .add-task-row input:focus { outline: none; border-color: var(--gold); }
+    .add-task-row button {
+      padding: 0.45rem 0.75rem;
+      font-size: 0.84rem;
+    }
+
+    @media (max-width: 900px) {
+      .layout-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 680px) {
       .title-area { align-items: flex-start; margin-left: 0; }
@@ -204,99 +334,34 @@
     </div>
   </div>
 
-  <div class="controls">
-    <div class="tabs">
-      <button id="btn-patch" class="active" onclick="loadTab('patch-notes.md', 'btn-patch')">Patch Notes</button>
-      <button id="btn-level" onclick="loadTab('level-guide.md', 'btn-level')">Leveling Guide</button>
-      <button id="btn-dungeon" onclick="loadTab('dungeons-gear.md', 'btn-dungeon')">Dungeons & Gear</button>
-    </div>
-    <input type="text" id="search" placeholder="🔍 Search active tab..." oninput="filterContent()" />
-  </div>
+  <div class="layout-grid">
+    <main>
+      <div class="controls">
+        <div class="tabs">
+          <button id="btn-patch" class="active" onclick="loadTab('patch-notes.md', 'btn-patch')">Patch Notes</button>
+          <button id="btn-level" onclick="loadTab('level-guide.md', 'btn-level')">Leveling Guide</button>
+          <button id="btn-dungeon" onclick="loadTab('dungeons-gear.md', 'btn-dungeon')">Dungeons & Gear</button>
+        </div>
+        <input type="text" id="search" placeholder="🔍 Search active tab..." oninput="filterContent()" />
+      </div>
 
-  <div id="content" class="card">Loading content...</div>
+      <div id="content" class="card">Loading content...</div>
+    </main>
 
-  <script>
-    const CLASS_DATA = {
-      warrior:     { color: "#C69B6D", icon: "classicon_warrior" },
-      paladin:     { color: "#F48CBA", icon: "classicon_paladin" },
-      hunter:      { color: "#AAD372", icon: "classicon_hunter" },
-      rogue:       { color: "#FFF468", icon: "classicon_rogue" },
-      priest:      { color: "#FFFFFF", icon: "classicon_priest" },
-      deathknight: { color: "#C41E3A", icon: "spell_deathknight_classicon" },
-      shaman:      { color: "#0070DD", icon: "classicon_shaman" },
-      mage:        { color: "#3FC7EB", icon: "classicon_mage" },
-      warlock:     { color: "#8788EE", icon: "classicon_warlock" },
-      monk:        { color: "#00FF98", icon: "classicon_monk" },
-      druid:       { color: "#FF7C0A", icon: "classicon_druid" }
-    };
-
-    async function loadCharacter() {
-      try {
-        const res = await fetch('./character.json?t=' + Date.now());
-        if (!res.ok) return;
-        const c = await res.json();
-        const key = (c.class || "warrior").toLowerCase().replace(/\s+/g, "");
-        const info = CLASS_DATA[key] || CLASS_DATA.warrior;
-
-        document.documentElement.style.setProperty('--class-color', info.color);
-        document.getElementById('class-icon').src = `https://zamimg.com{info.icon}.jpg`;
-        document.getElementById('char-level').textContent = `Lv ${c.level || 1}`;
-        document.getElementById('char-name').textContent = `${c.name || "Hero"} (${c.faction || ""})`;
-        document.getElementById('char-spec').textContent = `${c.race || ""} • ${c.spec || ""} ${c.class || ""}`;
-        document.getElementById('char-zone').textContent = `📍 ${c.zone || "Unknown"}  |  🏠 ${c.hearthstone || "Not set"}`;
-        document.getElementById('char-prof').textContent = `🛠️ ${c.professions || "None"}`;
-      } catch (e) {
-        console.warn("Could not load character.json", e);
-      }
-    }
-
-    let currentRawMarkdown = "";
-
-    function renderMarkdown(md) {
-      if (typeof marked !== "undefined" && marked.parse) {
-        return marked.parse(md);
-      }
-      return "<pre style='white-space:pre-wrap;font-family:inherit;'>" + md.replace(/</g, "&lt;") + "</pre>";
-    }
-
-    async function loadTab(file, btnId) {
-      document.querySelectorAll('.tabs button').forEach(b => b.classList.remove('active'));
-      document.getElementById(btnId).classList.add('active');
-      document.getElementById('search').value = "";
-      const contentEl = document.getElementById('content');
-      contentEl.innerHTML = "Loading " + file + "...";
-
-      try {
-        const res = await fetch('./' + file + '?t=' + Date.now());
-        if (!res.ok) throw new Error("File not found (" + res.status + ")");
-        currentRawMarkdown = await res.text();
-        contentEl.innerHTML = renderMarkdown(currentRawMarkdown);
-
-        const lastMod = res.headers.get("Last-Modified");
-        document.getElementById('last-updated').textContent = lastMod
-          ? "Last updated: " + new Date(lastMod).toLocaleString('en-GB', { dateStyle: 'short', timeStyle: 'short' })
-          : "Loaded: " + file;
-      } catch (err) {
-        contentEl.innerHTML = `<h2>Could not load <code>${file}</code></h2>
-          <p>Make sure the file exists in the root folder of your GitHub repository with this exact filename.</p>`;
-      }
-    }
-
-    function filterContent() {
-      const q = document.getElementById('search').value.toLowerCase().trim();
-      const contentEl = document.getElementById('content');
-      if (!q) {
-        contentEl.innerHTML = renderMarkdown(currentRawMarkdown);
-        return;
-      }
-      const filteredLines = currentRawMarkdown
-        .split('\n')
-        .filter(line => line.toLowerCase().includes(q) || line.startsWith('#'));
-      contentEl.innerHTML = renderMarkdown(filteredLines.join('\n') || "*No matching results found.*");
-    }
-
-    loadCharacter();
-    loadTab('patch-notes.md', 'btn-patch');
-  </script>
-</body>
-</html>
+    <aside class="sidebar">
+      <div class="widget">
+        <h3 class="widget-title">🎯 Next Milestones</h3>
+        <div class="milestone-list" id="milestones-box">
+          <div class="milestone-item">
+            <span class="milestone-label">Next Zone</span>
+            <span class="milestone-val" id="ms-zone">Loading...</span>
+          </div>
+          <div class="milestone-item">
+            <span class="milestone-label">Next Dungeon</span>
+            <span class="milestone-val" id="ms-dungeon">Loading...</span>
+          </div>
+          <div class="milestone-item">
+            <span class="milestone-label">Mount & Gold Goal</span>
+            <span class="milestone-val" id="ms-mount">Loading...</span>
+          </div>
+          <div class="milestone-item">
