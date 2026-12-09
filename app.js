@@ -129,6 +129,13 @@ async function loadStatus() {
     const res = await fetch('./status.json?t=' + Date.now());
     if (!res.ok) return;
     const data = await res.json();
+    if (data.tracker) {
+      const gold = data.tracker.current_gold || '0g';
+      const lvls = data.tracker.levels_gained_week || '+0 levels';
+      document.getElementById('tr-gold-lvl').textContent = gold + '  •  ' + lvls;
+      document.getElementById('tr-session').textContent = data.tracker.last_session || '—';
+      document.getElementById('tr-goal').textContent = data.tracker.active_goal || '—';
+    }
     if (data.milestones) {
       document.getElementById('ms-zone').textContent = data.milestones.next_zone || '—';
       document.getElementById('ms-dungeon').textContent = data.milestones.next_dungeon || '—';
@@ -141,6 +148,7 @@ async function loadStatus() {
     console.warn('Could not load status.json', e);
   }
 }
+
 
 let currentRawMarkdown = '';
 
