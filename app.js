@@ -12,7 +12,7 @@ const CLASS_DATA = {
   druid:       { color: "#FF7C0A", icon: "classicon_druid" }
 };
 
-const ICON_BASE = "https://zamimg.com";
+const ICON_BASE = "https://zamimg.com" + "/images/wow/icons/large/";
 
 async function loadCharacter() {
   try {
