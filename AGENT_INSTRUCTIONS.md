@@ -12,4 +12,5 @@ When updating this project:
    - Always keep `dungeons-gear.md` updated with upcoming dungeons for the user's level bracket, required pre-quests (and where to pick them up), and notable gear upgrades for their spec.
 5. Update `patch-notes.md` with a concise summary (newest on top with date), highlighting changes relevant to the user's class/spec. Do not modify `index.html` or `app.js`.
 6. Save a reusable skill for this workflow.
-7. Run `git add .`, `git commit -m "Update WoW Forever hub"`, and `git push`.
+7. Always validate `character.json` and `status.json` as valid JSON before committing.
+8. Run `git add .`, `git commit -m "Update WoW Forever hub"`, and `git push`.
