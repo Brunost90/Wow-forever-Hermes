@@ -1,4 +1,10 @@
 {
+  "tracker": {
+    "current_gold": "1g 25s",
+    "levels_gained_week": "+0 levels",
+    "last_session": "Ready to start",
+    "active_goal": "Unlock first dungeon & save for mount"
+  },
   "milestones": {
     "next_zone": "Westfall (Lv 10–18)",
     "next_dungeon": "The Deadmines (Lv 17–21)",
