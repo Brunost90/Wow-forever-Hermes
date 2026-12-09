@@ -1,0 +1,1 @@
+The purpose is to create a easy overview for myself to keep track of which zones and what i should do at different levelranges in wow forever. It will also show which hotfixes and updates have been deployed.
