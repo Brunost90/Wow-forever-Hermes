@@ -49,260 +49,54 @@
       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
       min-width: 310px;
     }
-    .icon-wrap {
-      position: relative;
-      width: 56px;
-      height: 56px;
-      flex-shrink: 0;
-    }
-    .icon-wrap img {
-      width: 56px;
-      height: 56px;
-      border-radius: 8px;
-      border: 2px solid var(--class-color);
-      display: block;
-      background: #1c2230;
-    }
-    .level-badge {
-      position: absolute;
-      bottom: -6px;
-      right: -6px;
-      background: #0b0e14;
-      color: var(--gold);
-      border: 1px solid var(--gold);
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 1px 6px;
-      border-radius: 999px;
-    }
-    .char-info {
-      display: flex;
-      flex-direction: column;
-      gap: 0.15rem;
-      font-size: 0.85rem;
-    }
-    .char-name {
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--class-color);
-    }
+    .icon-wrap { position: relative; width: 56px; height: 56px; flex-shrink: 0; }
+    .icon-wrap img { width: 56px; height: 56px; border-radius: 8px; border: 2px solid var(--class-color); display: block; background: #1c2230; }
+    .level-badge { position: absolute; bottom: -6px; right: -6px; background: #0b0e14; color: var(--gold); border: 1px solid var(--gold); font-size: 0.75rem; font-weight: 700; padding: 1px 6px; border-radius: 999px; }
+    .char-info { display: flex; flex-direction: column; gap: 0.15rem; font-size: 0.85rem; }
+    .char-name { font-size: 1.05rem; font-weight: 700; color: var(--class-color); }
     .char-sub { color: var(--text); font-weight: 500; }
     .char-meta { color: var(--muted); font-size: 0.8rem; }
-    .title-area {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 0.5rem;
-      margin-left: auto;
-    }
-    h1 {
-      color: var(--gold);
-      margin: 0;
-      font-size: 1.65rem;
-      letter-spacing: 0.5px;
-    }
-    .updated {
-      font-size: 0.82rem;
-      color: var(--muted);
-      background: var(--card);
-      padding: 0.3rem 0.75rem;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-    }
-    .layout-grid {
-      display: grid;
-      grid-template-columns: 1fr 330px;
-      gap: 1.5rem;
-      align-items: start;
-    }
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 0.75rem;
-      margin-bottom: 1rem;
-    }
-    .tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-    button {
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 0.55rem 1rem;
-      border-radius: 6px;
-      cursor: pointer;
-      font-weight: 600;
-      transition: all 0.15s ease;
-    }
+    .title-area { display: flex; flex-direction: column; align-items: flex-end; gap: 0.5rem; margin-left: auto; }
+    h1 { color: var(--gold); margin: 0; font-size: 1.65rem; letter-spacing: 0.5px; }
+    .updated { font-size: 0.82rem; color: var(--muted); background: var(--card); padding: 0.3rem 0.75rem; border-radius: 999px; border: 1px solid var(--border); }
+    .layout-grid { display: grid; grid-template-columns: 1fr 330px; gap: 1.5rem; align-items: start; }
+    .controls { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; margin-bottom: 1rem; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    button { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 0.55rem 1rem; border-radius: 6px; cursor: pointer; font-weight: 600; transition: all 0.15s ease; }
     button:hover { border-color: var(--gold); }
-    button.active {
-      background: var(--gold);
-      color: #0b0e14;
-      border-color: var(--gold);
-    }
-    #search {
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 0.55rem 0.9rem;
-      border-radius: 6px;
-      min-width: 200px;
-      font-size: 0.92rem;
-    }
+    button.active { background: var(--gold); color: #0b0e14; border-color: var(--gold); }
+    #search { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 0.55rem 0.9rem; border-radius: 6px; min-width: 200px; font-size: 0.92rem; }
     #search:focus { outline: none; border-color: var(--blue); }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.65rem;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-    }
-    .card h2 {
-      color: var(--blue);
-      margin-top: 0;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.4rem;
-    }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.65rem; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
+    .card h2 { color: var(--blue); margin-top: 0; border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; }
     .card h3 { color: var(--gold); margin-top: 1.5rem; }
     .card ul { padding-left: 1.25rem; }
     .card li { margin-bottom: 0.4rem; }
-    code {
-      background: #1d2534;
-      color: #ffd479;
-      padding: 0.15rem 0.4rem;
-      border-radius: 4px;
-      font-size: 0.9em;
-    }
-    pre {
-      position: relative;
-      background: #0d1118;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 0.85rem 1rem;
-      overflow-x: auto;
-    }
+    code { background: #1d2534; color: #ffd479; padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.9em; }
+    pre { position: relative; background: #0d1118; border: 1px solid var(--border); border-radius: 6px; padding: 0.85rem 1rem; overflow-x: auto; }
     pre code { background: transparent; padding: 0; }
-    .copy-btn {
-      position: absolute;
-      top: 6px;
-      right: 6px;
-      font-size: 0.72rem;
-      padding: 0.25rem 0.5rem;
-      background: var(--card-alt);
-      color: var(--muted);
-    }
+    .copy-btn { position: absolute; top: 6px; right: 6px; font-size: 0.72rem; padding: 0.25rem 0.5rem; background: var(--card-alt); color: var(--muted); }
     .copy-btn:hover { color: var(--gold); }
-
-    .sidebar {
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-    }
-    .widget {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.25rem;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
-    }
-    .widget-title {
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--gold);
-      margin: 0 0 0.85rem 0;
-      padding-bottom: 0.45rem;
-      border-bottom: 1px solid var(--border);
-    }
-    .milestone-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.65rem;
-      font-size: 0.86rem;
-    }
-    .milestone-item {
-      background: var(--card-alt);
-      border-left: 3px solid var(--blue);
-      padding: 0.5rem 0.7rem;
-      border-radius: 0 6px 6px 0;
-    }
-    .milestone-label {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      color: var(--muted);
-      display: block;
-    }
-    .milestone-val {
-      color: var(--text);
-      font-weight: 600;
-    }
-    .checklist {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-    .checklist li {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.55rem;
-      font-size: 0.88rem;
-      background: var(--card-alt);
-      padding: 0.5rem 0.65rem;
-      border-radius: 6px;
-    }
-    .checklist li.done {
-      opacity: 0.55;
-      text-decoration: line-through;
-    }
-    .checklist input[type="checkbox"] {
-      accent-color: var(--gold);
-      margin-top: 0.25rem;
-      cursor: pointer;
-      width: 15px;
-      height: 15px;
-      flex-shrink: 0;
-    }
+    .sidebar { display: flex; flex-direction: column; gap: 1.25rem; }
+    .widget { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3); }
+    .widget-title { font-size: 0.95rem; font-weight: 700; color: var(--gold); margin: 0 0 0.85rem 0; padding-bottom: 0.45rem; border-bottom: 1px solid var(--border); }
+    .milestone-list { display: flex; flex-direction: column; gap: 0.65rem; font-size: 0.86rem; }
+    .milestone-item { background: var(--card-alt); border-left: 3px solid var(--blue); padding: 0.5rem 0.7rem; border-radius: 0 6px 6px 0; }
+    .milestone-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); display: block; }
+    .milestone-val { color: var(--text); font-weight: 600; }
+    .checklist { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+    .checklist li { display: flex; align-items: flex-start; gap: 0.55rem; font-size: 0.88rem; background: var(--card-alt); padding: 0.5rem 0.65rem; border-radius: 6px; }
+    .checklist li.done { opacity: 0.55; text-decoration: line-through; }
+    .checklist input[type="checkbox"] { accent-color: var(--gold); margin-top: 0.25rem; cursor: pointer; width: 15px; height: 15px; flex-shrink: 0; }
     .checklist label { cursor: pointer; flex: 1; }
-    .del-note {
-      background: transparent;
-      border: none;
-      color: var(--muted);
-      padding: 0 4px;
-      font-size: 0.85rem;
-    }
+    .del-note { background: transparent; border: none; color: var(--muted); padding: 0 4px; font-size: 0.85rem; }
     .del-note:hover { color: #f87171; }
-    .add-task-row {
-      display: flex;
-      gap: 0.4rem;
-      margin-top: 0.85rem;
-    }
-    .add-task-row input {
-      flex: 1;
-      background: #0d1118;
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 0.45rem 0.65rem;
-      border-radius: 6px;
-      font-size: 0.84rem;
-    }
+    .add-task-row { display: flex; gap: 0.4rem; margin-top: 0.85rem; }
+    .add-task-row input { flex: 1; background: #0d1118; border: 1px solid var(--border); color: var(--text); padding: 0.45rem 0.65rem; border-radius: 6px; font-size: 0.84rem; }
     .add-task-row input:focus { outline: none; border-color: var(--gold); }
-    .add-task-row button {
-      padding: 0.45rem 0.75rem;
-      font-size: 0.84rem;
-    }
-
-    @media (max-width: 900px) {
-      .layout-grid { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 680px) {
-      .title-area { align-items: flex-start; margin-left: 0; }
-    }
+    .add-task-row button { padding: 0.45rem 0.75rem; font-size: 0.84rem; }
+    @media (max-width: 900px) { .layout-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 680px) { .title-area { align-items: flex-start; margin-left: 0; } }
   </style>
 </head>
 <body>
@@ -319,7 +113,6 @@
         <div class="char-meta" id="char-prof">🛠️ Professions: —</div>
       </div>
     </div>
-
     <div class="title-area">
       <h1>⚔️ WoW Forever – Personal Hub</h1>
       <div id="last-updated" class="updated">Status: Ready</div>
@@ -336,7 +129,6 @@
         </div>
         <input type="text" id="search" placeholder="🔍 Search active tab..." oninput="filterContent()" />
       </div>
-
       <div id="content" class="card">Loading content...</div>
     </main>
 
@@ -344,22 +136,23 @@
       <div class="widget">
         <h3 class="widget-title">🎯 Next Milestones</h3>
         <div class="milestone-list" id="milestones-box">
-          <div class="milestone-item">
-            <span class="milestone-label">Next Zone</span>
-            <span class="milestone-val" id="ms-zone">Loading...</span>
-          </div>
-          <div class="milestone-item">
-            <span class="milestone-label">Next Dungeon</span>
-            <span class="milestone-val" id="ms-dungeon">Loading...</span>
-          </div>
-          <div class="milestone-item">
-            <span class="milestone-label">Mount & Gold Goal</span>
-            <span class="milestone-val" id="ms-mount">Loading...</span>
-          </div>
-          <div class="milestone-item">
-            <span class="milestone-label">Next Key Skill / Talent</span>
-            <span class="milestone-val" id="ms-skill">Loading...</span>
-          </div>
+          <div class="milestone-item"><span class="milestone-label">Next Zone</span><span class="milestone-val" id="ms-zone">Loading...</span></div>
+          <div class="milestone-item"><span class="milestone-label">Next Dungeon</span><span class="milestone-val" id="ms-dungeon">Loading...</span></div>
+          <div class="milestone-item"><span class="milestone-label">Mount & Gold Goal</span><span class="milestone-val" id="ms-mount">Loading...</span></div>
+          <div class="milestone-item"><span class="milestone-label">Next Key Skill / Talent</span><span class="milestone-val" id="ms-skill">Loading...</span></div>
         </div>
       </div>
+      <div class="widget">
+        <h3 class="widget-title">✅ Session Checklist</h3>
+        <ul class="checklist" id="checklist-box"><li>Loading tasks...</li></ul>
+        <form class="add-task-row" onsubmit="addCustomTask(event)">
+          <input type="text" id="new-task-input" placeholder="Add quick note..." />
+          <button type="submit">+</button>
+        </form>
+      </div>
+    </aside>
+  </div>
 
+  <script src="./app.js"></script>
+</body>
+</html>
